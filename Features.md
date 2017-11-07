@@ -5,3 +5,6 @@ Following are the features of Facebook Analytics:
 + Retention
 + Top Customers
 + Automated insights
+
+# Demographics
+Facebook-Analytics provides rich demographics. Age, gender, race to name a few are readily available with the application.
