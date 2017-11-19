@@ -10,7 +10,7 @@ Following are the features of Facebook Analytics:
 Facebook-Analytics provides rich demographics. Age, gender, race to name a few are readily available with the application.
 
 # Funnels
-Determine customer activities with your business. Get state of the of art graphics to help your business core.
+Determine customer activities with your business. Get the state of the of art graphics to help your business core.
 
 # Retention
 Is your bottom line keeping your alive. Facebook Analytics gives charts and tables to assist with that. Maintain the bottom line and grow your business.
